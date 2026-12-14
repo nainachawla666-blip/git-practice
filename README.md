@@ -1,1 +1,1 @@
-# My Git Practice 
+# My Git Practices 
